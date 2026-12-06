@@ -57,7 +57,7 @@ class User extends Authenticatable implements FilamentUser
 
     public function canAccessFilament() : bool
     {
-        return true;
+        return (bool) $this->is_admin;
     }
 
 }
